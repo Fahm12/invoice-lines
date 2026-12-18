@@ -39,6 +39,12 @@ get a class and a confidence per line, plus a check of whether the item rows add
 up to the total rows. Everything runs in the browser from `docs/model.json`
 (1,599 coefficients); no text leaves the page.
 
+![The demo labelling a held-out supplier's invoice](docs/screenshot.png)
+
+The invoice in that screenshot uses the held-out suppliers' wording (`كود المستند`,
+`مقدم الخدمة`, `مجموع البنود`, `المبلغ النهائي`), so the model never read those labels
+while training.
+
 ## The data, honestly
 
 `src/corpus.py` generates it, seed 7: 40 suppliers, 6 invoices each, 240
