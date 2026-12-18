@@ -127,7 +127,7 @@ honest next step, and it would move the footer class before anything else.
 ```bash
 python -m src.corpus      # regenerate data/corpus.csv (deterministic, seed 7)
 python -m src.train       # ablations, metrics, and docs/model.json
-python -m pytest -q       # 25 tests
+python -m pytest -q       # 27 tests
 ```
 
 The demo is static. Serve the folder and open `docs/index.html`:
