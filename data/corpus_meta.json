@@ -1,0 +1,615 @@
+{
+  "seed": 7,
+  "vendors": [
+    {
+      "vendor": "V01",
+      "split": "train",
+      "name": "شركة النور للاستيراد والتصدير",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V02",
+      "split": "train",
+      "name": "شركة الأندلس للخدمات",
+      "digits": true,
+      "style": "colon",
+      "sep": "\t",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V03",
+      "split": "train",
+      "name": "شركة القمة للاستيراد والتصدير",
+      "digits": true,
+      "style": "padded",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V04",
+      "split": "train",
+      "name": "شركة الراية للشحن",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V05",
+      "split": "train",
+      "name": "شركة الواحة للتجارة",
+      "digits": false,
+      "style": "padded",
+      "sep": "  ",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V06",
+      "split": "train",
+      "name": "مؤسسة الفجر للتوريدات",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V07",
+      "split": "train",
+      "name": "مؤسسة القمة للاستيراد والتصدير",
+      "digits": false,
+      "style": "colon",
+      "sep": "\t",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": "جنيه"
+    },
+    {
+      "vendor": "V08",
+      "split": "train",
+      "name": "مؤسسة الوادي للخدمات",
+      "digits": true,
+      "style": "colon",
+      "sep": "\t",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": "LE"
+    },
+    {
+      "vendor": "V09",
+      "split": "train",
+      "name": "شركة النسر للتوريدات",
+      "digits": true,
+      "style": "colon",
+      "sep": " | ",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V10",
+      "split": "train",
+      "name": "مؤسسة الواحة للتقنية",
+      "digits": false,
+      "style": "plain",
+      "sep": "  ",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": "جنيه"
+    },
+    {
+      "vendor": "V11",
+      "split": "train",
+      "name": "شركة البركة للشحن",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": "LE"
+    },
+    {
+      "vendor": "V12",
+      "split": "train",
+      "name": "شركة الدلتا للأجهزة المكتبية",
+      "digits": false,
+      "style": "padded",
+      "sep": "\t",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": "LE"
+    },
+    {
+      "vendor": "V13",
+      "split": "train",
+      "name": "شركة النيل للحلول الرقمية",
+      "digits": false,
+      "style": "padded",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "price",
+        "qty",
+        "total"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V14",
+      "split": "train",
+      "name": "مؤسسة المستقبل للتجارة",
+      "digits": false,
+      "style": "colon",
+      "sep": "\t",
+      "item_order": [
+        "desc",
+        "price",
+        "qty",
+        "total"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V15",
+      "split": "train",
+      "name": "مؤسسة المدينة للاستيراد والتصدير",
+      "digits": false,
+      "style": "plain",
+      "sep": "\t",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "جنيه"
+    },
+    {
+      "vendor": "V16",
+      "split": "train",
+      "name": "مؤسسة الفجر للاستيراد والتصدير",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V17",
+      "split": "train",
+      "name": "مؤسسة السلام للتقنية",
+      "digits": false,
+      "style": "padded",
+      "sep": " | ",
+      "item_order": [
+        "qty",
+        "desc",
+        "price",
+        "total"
+      ],
+      "currency": "جنيه"
+    },
+    {
+      "vendor": "V18",
+      "split": "train",
+      "name": "شركة الفجر للشحن",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "price",
+        "qty",
+        "total"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V19",
+      "split": "train",
+      "name": "مؤسسة الجزيرة للاستيراد والتصدير",
+      "digits": false,
+      "style": "colon",
+      "sep": "\t",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V20",
+      "split": "train",
+      "name": "شركة المروة للحلول الرقمية",
+      "digits": true,
+      "style": "colon",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V21",
+      "split": "train",
+      "name": "شركة النور للصناعة",
+      "digits": true,
+      "style": "colon",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V22",
+      "split": "train",
+      "name": "شركة الجزيرة للتجارة",
+      "digits": false,
+      "style": "colon",
+      "sep": "  ",
+      "item_order": [
+        "desc",
+        "price",
+        "qty",
+        "total"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V23",
+      "split": "train",
+      "name": "شركة البركة للحلول الرقمية",
+      "digits": false,
+      "style": "colon",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V24",
+      "split": "train",
+      "name": "شركة الرواد للحلول الرقمية",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V25",
+      "split": "train",
+      "name": "شركة الأندلس للأجهزة المكتبية",
+      "digits": false,
+      "style": "plain",
+      "sep": "  ",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "جنيه"
+    },
+    {
+      "vendor": "V26",
+      "split": "train",
+      "name": "مؤسسة الفجر للخدمات",
+      "digits": false,
+      "style": "padded",
+      "sep": "  ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V27",
+      "split": "train",
+      "name": "مؤسسة السلام للاستيراد والتصدير",
+      "digits": false,
+      "style": "plain",
+      "sep": " | ",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "LE"
+    },
+    {
+      "vendor": "V28",
+      "split": "train",
+      "name": "شركة النيل للتقنية",
+      "digits": false,
+      "style": "colon",
+      "sep": "  ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V29",
+      "split": "test",
+      "name": "شركة المدينة للمقاولات",
+      "digits": false,
+      "style": "colon",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V30",
+      "split": "test",
+      "name": "مؤسسة البركة للخدمات",
+      "digits": true,
+      "style": "colon",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "price",
+        "qty",
+        "total"
+      ],
+      "currency": "جنيه"
+    },
+    {
+      "vendor": "V31",
+      "split": "test",
+      "name": "شركة الصفا للاستيراد والتصدير",
+      "digits": false,
+      "style": "plain",
+      "sep": "\t",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "LE"
+    },
+    {
+      "vendor": "V32",
+      "split": "test",
+      "name": "شركة الأمل للاستيراد والتصدير",
+      "digits": false,
+      "style": "padded",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V33",
+      "split": "test",
+      "name": "مؤسسة النيل للتجارة",
+      "digits": false,
+      "style": "colon",
+      "sep": " | ",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V34",
+      "split": "test",
+      "name": "مؤسسة الفجر للتجارة",
+      "digits": false,
+      "style": "plain",
+      "sep": " ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V35",
+      "split": "test",
+      "name": "مؤسسة المروة للتقنية",
+      "digits": true,
+      "style": "colon",
+      "sep": " | ",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "جنيه"
+    },
+    {
+      "vendor": "V36",
+      "split": "test",
+      "name": "مؤسسة الدلتا للمقاولات",
+      "digits": false,
+      "style": "padded",
+      "sep": "\t",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "EGP"
+    },
+    {
+      "vendor": "V37",
+      "split": "test",
+      "name": "مؤسسة النسر للتقنية",
+      "digits": false,
+      "style": "plain",
+      "sep": " | ",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": "LE"
+    },
+    {
+      "vendor": "V38",
+      "split": "test",
+      "name": "شركة الصفا للصناعة",
+      "digits": true,
+      "style": "padded",
+      "sep": "\t",
+      "item_order": [
+        "desc",
+        "qty",
+        "price",
+        "total"
+      ],
+      "currency": ""
+    },
+    {
+      "vendor": "V39",
+      "split": "test",
+      "name": "شركة السلام للخدمات",
+      "digits": true,
+      "style": "plain",
+      "sep": "\t",
+      "item_order": [
+        "total",
+        "price",
+        "qty",
+        "desc"
+      ],
+      "currency": "ج.م"
+    },
+    {
+      "vendor": "V40",
+      "split": "test",
+      "name": "شركة الأندلس للشحن",
+      "digits": false,
+      "style": "padded",
+      "sep": "  ",
+      "item_order": [
+        "desc",
+        "price",
+        "qty",
+        "total"
+      ],
+      "currency": ""
+    }
+  ],
+  "counts": {
+    "title": 240,
+    "header": 1198,
+    "item": 945,
+    "totals": 798,
+    "footer": 471
+  },
+  "rows": 3652,
+  "vendors_train": 28,
+  "vendors_test": 12
+}

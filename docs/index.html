@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تصنيف سطور الفاتورة العربية</title>
+<style>
+  :root {
+    --ink: #16181d; --muted: #5f6673; --line: #e3e4e8; --bg: #f6f6f4; --card: #ffffff;
+    --accent: #0f766e; --title: #7c3aed; --header: #0f766e; --item: #1d4ed8; --totals: #b45309; --footer: #6b7280;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.55 "Segoe UI", "Noto Naskh Arabic", "Tahoma", system-ui, sans-serif; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 10px; letter-spacing: -.2px; }
+  .lede { color: var(--muted); margin: 0 0 28px; max-width: 62ch; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  textarea { width: 100%; min-height: 260px; resize: vertical; border: 1px solid var(--line);
+    border-radius: 10px; padding: 14px; font: 15px/1.7 "Consolas", "Courier New", monospace;
+    color: var(--ink); background: #fcfcfb; direction: rtl; }
+  textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .row { display: flex; gap: 12px; align-items: center; margin-top: 14px; flex-wrap: wrap; }
+  button { background: var(--accent); color: #fff; border: 0; border-radius: 9px;
+    padding: 11px 20px; font: 600 15px/1 inherit; cursor: pointer; }
+  button:hover { filter: brightness(1.08); }
+  button.ghost { background: transparent; color: var(--muted); border: 1px solid var(--line); font-weight: 500; }
+  .hint { color: var(--muted); font-size: 14px; }
+  .summary { display: flex; gap: 10px; flex-wrap: wrap; margin: 26px 0 14px; }
+  .pill { border: 1px solid var(--line); background: var(--card); border-radius: 999px;
+    padding: 6px 14px; font-size: 14px; color: var(--muted); }
+  .pill b { color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; background: var(--card);
+    border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  th, td { text-align: right; padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-size: 13px; color: var(--muted); font-weight: 600; background: #fbfbfa; }
+  tr:last-child td { border-bottom: 0; }
+  td.line { font: 14px/1.6 "Consolas", "Courier New", monospace; word-break: break-word; }
+  .chip { display: inline-block; border-radius: 6px; padding: 3px 9px; font-size: 13px;
+    font-weight: 600; color: #fff; white-space: nowrap; }
+  .c-title { background: var(--title); } .c-header { background: var(--header); }
+  .c-item { background: var(--item); } .c-totals { background: var(--totals); }
+  .c-footer { background: var(--footer); }
+  .bar { height: 6px; background: #eceef1; border-radius: 3px; margin-top: 7px; overflow: hidden; }
+  .bar span { display: block; height: 100%; background: var(--accent); }
+  .conf { font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .check { margin-top: 18px; padding: 14px 16px; border-radius: 12px; font-size: 15px;
+    border: 1px solid var(--line); background: var(--card); }
+  .check.warn { border-color: #f0c789; background: #fdf6e9; }
+  .check.ok { border-color: #b6dcc9; background: #f0f8f3; }
+  footer { margin-top: 36px; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>تصنيف سطور الفاتورة العربية</h1>
+  <p class="lede">الصق سطور فاتورة كما تخرج من مستخرج النص، ويحكم النموذج على كل سطر: عنوان، بيانات، صنف، إجمالي، أو تذييل. النموذج مدرَّب على موردين لم يرَ غيرهم، ويُقاس على موردين لم يرهم أبدًا.</p>
+
+  <div class="card">
+    <textarea id="input" spellcheck="false">فاتورة خدمة
+كود المستند: 2026/118
+تاريخ الإصدار 04/12/2026
+مقدم الخدمة مؤسسة الوادي للحلول الرقمية
+الرقم الضريبي للمورد ٧٤١٨٨٢٩٠٣
+جهة التعاقد شركة الدلتا للتجارة
+نظام السداد تحويل بنكي
+اشتراك استضافة سنوي 1 1,200.00 1,200.00
+نسخ احتياطي شهري 12 45.00 540.00
+خدمة توصيل 1 120.00 120.00
+مجموع البنود 1,860.00
+قيمة الضريبة المضافة 260.40
+المبلغ النهائي 2,120.40 ج.م
+ورقة 1</textarea>
+    <div class="row">
+      <button id="run">صنّف السطور</button>
+      <button id="clear" class="ghost">امسح</button>
+      <span class="hint">كل شيء يجري في المتصفح، لا يخرج النص من جهازك.</span>
+    </div>
+  </div>
+
+  <div class="summary" id="summary"></div>
+  <div id="results"></div>
+  <div id="check"></div>
+
+  <footer>
+    النموذج: انحدار لوجستي على كلمات وحروف عربية وعلامات تنسيق، يقرأ السطر ومعه السطر الذي قبله والذي بعده.
+    مدرَّب على <span id="trained">2,554</span> سطرًا من 28 موردًا. الدقة على 12 موردًا لم يرهم: 0.908.
+    القواعد وحدها على نفس الموردين: 0.596. الأرقام كاملة في الـREADME، وأضعف نقطة في النموذج مكتوبة هناك أيضًا.
+  </footer>
+</div>
+<script src="scorer.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
