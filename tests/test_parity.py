@@ -29,3 +29,12 @@ def test_browser_scorer_matches_python():
     browser_probs = json.loads(out.stdout)
     worst = max(abs(a[c] - b[c]) for a, b in zip(python_probs, browser_probs) for c in a)
     assert worst < 1e-6, worst
+
+
+@pytest.mark.skipif(shutil.which("node") is None, reason="node is not installed")
+@pytest.mark.parametrize("name", ["app.js", "scorer.js"])
+def test_browser_scripts_parse(name):
+    """A syntax error in the demo is a broken page, not a broken test."""
+    result = subprocess.run(["node", "--check", str(ROOT / "docs" / name)],
+                            capture_output=True, text=True)
+    assert result.returncode == 0, result.stderr

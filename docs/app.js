@@ -28,7 +28,7 @@
 
   function lastAmount(line) {
     var text = line.replace(/[\u0660-\u0669]/g, function (d) { return String(d.charCodeAt(0) - 0x0660); })
-      .replace(/\u066c/g, ",").replace(/\u066b, ".");
+      .replace(/\u066c/g, ",").replace(/\u066b/g, ".");
     var nums = text.match(/\d[\d,]*(?:\.\d+)?/g);
     if (!nums) return null;
     var value = parseFloat(nums[nums.length - 1].replace(/,/g, ""));
